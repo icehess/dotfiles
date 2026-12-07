@@ -1,5 +1,5 @@
 [tools]
-erlang = "27.3.4.15"
+erlang = "27.3.4.20"
 node = "lts"
 rebar = "latest"
 rust = {
